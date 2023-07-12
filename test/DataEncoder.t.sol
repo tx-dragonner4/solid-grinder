@@ -16,8 +16,8 @@ contract DataEncoderTest is Test {
     address deployer = vm.addr(deployerPrivateKey);
     address alice = makeAddr("Alice");
 
-    Mock_DataEncoder encoder;
     AddressTable table;
+    Mock_DataEncoder encoder;
 
     function setUp() public {
         vm.startPrank(deployer);
